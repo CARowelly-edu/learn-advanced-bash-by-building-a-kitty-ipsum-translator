@@ -63,3 +63,9 @@ chmod +x script.sh
 sudo nano script.sh
 sudo nano script.sh
 ./script.sh
+__vsc_prompt_cmd_original
+./script.sh
+./script.sh
+./script.sh
+./script.sh
+echo Craig
