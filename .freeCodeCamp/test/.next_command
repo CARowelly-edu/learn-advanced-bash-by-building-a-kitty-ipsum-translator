@@ -72,3 +72,4 @@ echo Craig
 stderr 2> Craig
 echo Craig
 echo Craig
+./script.sh < name.txt
