@@ -121,3 +121,4 @@ grep 'meow[a-z]*' kitty_ipsum_1.txt --c -n
 grep 'meow[a-z]*' kitty_ipsum_1.txt -c -n
 man grep
 grep 'meow[a-z]*' kitty_ipsum_1.txt -o -n
+grep -o 'meow[a-z]*' kitty_ipsum_1.txt
