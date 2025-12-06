@@ -69,3 +69,5 @@ __vsc_prompt_cmd_original
 ./script.sh
 ./script.sh
 echo Craig
+stderr 2> Craig
+echo Craig
