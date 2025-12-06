@@ -62,3 +62,4 @@ touch script.sh
 chmod +x script.sh
 sudo nano script.sh
 sudo nano script.sh
+./script.sh
