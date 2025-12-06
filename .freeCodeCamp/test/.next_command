@@ -82,3 +82,9 @@ wc kitty_ipsum_1.txt
 wc man
 man wc
 __vsc_prompt_cmd_original
+man wc -1
+wc kitty_ipsum_1.txt -1
+wc -1 kitty_ipsum_1.txt
+wc -1 kitty_ipsum_1.txt
+wc -1 kitty_ipsum_1.txt
+wc -l kitty_ipsum_1.txt
