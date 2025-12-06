@@ -55,3 +55,4 @@ echo $NAME
 echo Craig
 echo $NAME
 cat
+cat name.txt
